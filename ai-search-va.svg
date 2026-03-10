@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#8a6bff"/>
+      <stop offset="1" stop-color="#ff77b7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="460" rx="34" fill="#fff8fc"/>
+  <rect x="36" y="42" width="828" height="376" rx="28" fill="url(#g1)" opacity=".12"/>
+  <rect x="92" y="108" width="716" height="66" rx="24" fill="#ffffff"/>
+  <circle cx="142" cy="141" r="18" fill="#7d69ff"/>
+  <rect x="178" y="123" width="330" height="18" rx="9" fill="#d7cffd"/>
+  <rect x="178" y="147" width="250" height="12" rx="6" fill="#ebe6ff"/>
+  <rect x="92" y="204" width="456" height="158" rx="24" fill="#ffffff"/>
+  <rect x="578" y="204" width="230" height="158" rx="24" fill="#fff0f7"/>
+  <circle cx="693" cy="264" r="42" fill="#ff77b7"/>
+  <path d="M675 264h36M693 246v36" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <rect x="128" y="240" width="260" height="16" rx="8" fill="#cfc3ff"/>
+  <rect x="128" y="272" width="180" height="14" rx="7" fill="#e8e1ff"/>
+  <rect x="128" y="302" width="310" height="14" rx="7" fill="#e8e1ff"/>
+</svg>

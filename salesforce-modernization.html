@@ -1,54 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Legacy → Salesforce Modernization | Jashna Kapadia</title>
-  <link rel="stylesheet" href="../styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legacy to Modern Salesforce — Jashna Kapadia</title>
+  <link rel="stylesheet" href="../styles.css" />
   <script defer src="../script.js"></script>
 </head>
 <body>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
 
-<header>
-  <div class="nav">
-    <a href="../index.html" class="logo">JK</a>
-    <div class="menu">
-      <a href="../index.html#work">Work</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html">JK</a>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
       <a href="../timeline.html">Timeline</a>
-      <a href="../index.html#about">About</a>
-    </div>
-  </div>
-</header>
+    </nav>
+  </header>
 
-<section class="work project-detail" style="padding-top:140px;">
-  <a href="../index.html#work" class="back-link">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    Back to projects
-  </a>
+  <main class="case-shell">
+    <a class="back-link" href="../index.html#work">← Back to work</a>
 
-  <div class="section-label">Salesforce</div>
-  <h1>Legacy → Salesforce Modernization</h1>
-  <p class="project-sub">Rebuilding operational systems using Salesforce</p>
+    <section class="case-hero reveal">
+      <div class="section-tag">Salesforce / Service Transformation</div>
+      <h1>Legacy to Modern Salesforce</h1>
+      <p>
+        A transformation story focused on replacing manual, fragmented workflows with more structured
+        service orchestration, approval visibility, and scalable lifecycle management.
+      </p>
+      <img src="../assets/projects/salesforce-modernization.svg" alt="Salesforce modernization illustration" />
+    </section>
 
-  <div class="card simple">
-    <h3>Problem</h3>
-    <p>Operational teams relied on decades-old custom-built systems with poor user experience, limited reporting, and high maintenance overhead. Tribal knowledge was the only documentation, and onboarding new team members took months.</p>
-  </div>
+    <section class="story-section reveal">
+      <div class="story-grid">
+        <article class="story-card">
+          <h3>Problem</h3>
+          <p>
+            Manual processes, disconnected approvals, and poor lifecycle visibility
+            made service operations slower, harder to manage, and less scalable.
+          </p>
+        </article>
+        <article class="story-card">
+          <h3>Approach</h3>
+          <p>
+            Reframed workflow design around structured service operations, approval logic,
+            automation opportunities, and better operational transparency.
+          </p>
+        </article>
+        <article class="story-card">
+          <h3>Impact</h3>
+          <p>
+            Greater consistency, cleaner execution paths, and stronger foundations
+            for future modernization and platform scale.
+          </p>
+        </article>
+      </div>
 
-  <div class="card simple">
-    <h3>Solution</h3>
-    <p>Drove the end-to-end modernization onto Salesforce — mapping legacy workflows, designing new process architecture, configuring custom objects and automation, and managing change across operations, training, and go-live.</p>
-  </div>
-
-  <div class="card simple">
-    <h3>Impact</h3>
-    <p>Replaced fragile legacy systems with a modern, maintainable CRM platform. Improved operational efficiency, enabled self-service reporting, and dramatically reduced onboarding time for new team members.</p>
-  </div>
-</section>
-
-<footer>
-  <p>&copy; 2025 Jashna Kapadia</p>
-</footer>
-
+      <div class="diagram-stage reveal">
+        <h3 class="diagram-title">Animated service flow</h3>
+        <div class="flow-row">
+          <div class="flow-node node-purple">Legacy Requests</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-node node-pink">Salesforce Workflow + Approval</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-node node-teal">Operational Visibility</div>
+        </div>
+        <div class="note-band">
+          Modernization is most valuable when it simplifies the work, not just the technology stack.
+        </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100">
+  <rect width="320" height="100" rx="20" fill="#ffffff"/>
+  <path d="M75 36 Q160 -6 245 36" fill="none" stroke="#e41f2b" stroke-width="8"/>
+  <text x="160" y="64" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#0b3b8c">citi</text>
+</svg>

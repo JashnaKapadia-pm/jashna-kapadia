@@ -1,69 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Career Timeline | Jashna Kapadia</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Timeline — Jashna Kapadia</title>
+  <link rel="stylesheet" href="styles.css" />
   <script defer src="script.js"></script>
 </head>
 <body>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
 
-<header>
-  <div class="nav">
-    <a href="index.html" class="logo">JK</a>
-    <div class="menu">
+  <header class="site-header">
+    <a class="brand" href="index.html">JK</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
       <a href="index.html#work">Work</a>
-      <a href="timeline.html">Timeline</a>
       <a href="index.html#about">About</a>
-    </div>
-  </div>
-</header>
+    </nav>
+  </header>
 
-<section class="work" style="padding-top:140px;">
-  <a href="index.html" class="back-link">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    Back to portfolio
-  </a>
+  <main class="case-shell">
+    <a class="back-link" href="index.html">← Back home</a>
 
-  <div class="section-label">Experience</div>
-  <h1>Career Timeline</h1>
-  <p style="color:var(--muted);margin-bottom:48px;max-width:500px;">
-    A journey through enterprise technology, fintech, and product leadership.
-  </p>
+    <section class="case-hero reveal">
+      <div class="section-tag">Career Timeline</div>
+      <h1>A journey across search, advisory platforms, payments, and product modernization.</h1>
+      <p>
+        Experience spanning enterprise product strategy, platform transformation,
+        user-facing product design, service workflow modernization, and cross-functional delivery
+        in complex financial services environments.
+      </p>
+    </section>
 
-  <div class="timeline-grid">
+    <section class="story-section reveal">
+      <div class="story-grid">
+        <article class="story-card gradient-purple">
+          <img src="assets/logos/jpm.svg" alt="JPMorgan Chase logo" style="height:60px; width:100%; object-fit:contain; margin-bottom:12px;">
+          <h3>JPMorgan Chase</h3>
+          <p><strong>Senior Product Manager</strong></p>
+          <p>
+            Leading initiatives across enterprise search, contextual help, user preferences,
+            and AI-powered virtual assistant capabilities.
+          </p>
+        </article>
 
-    <div class="timeline-item">
-      <img src="assets/jpm.svg" alt="JPMorgan Chase">
-      <h3>JPMorgan Chase</h3>
-      <p>Senior Product Manager — Led enterprise AI search and virtual assistant platform, driving parametric recognition and contextual ranking at scale.</p>
-    </div>
+        <article class="story-card gradient-blue">
+          <img src="assets/logos/schwab.svg" alt="Charles Schwab logo" style="height:60px; width:100%; object-fit:contain; margin-bottom:12px;">
+          <h3>Charles Schwab</h3>
+          <p><strong>Senior Product Manager</strong></p>
+          <p>
+            Drove advisory platform modernization and enterprise transformation,
+            with strong emphasis on platform design and scalable operations.
+          </p>
+        </article>
 
-    <div class="timeline-item">
-      <img src="assets/schwab.svg" alt="Charles Schwab">
-      <h3>Charles Schwab</h3>
-      <p>Product Manager — Advisory platform modernization, building decision intelligence tools and structured requirements systems.</p>
-    </div>
+        <article class="story-card gradient-teal">
+          <img src="assets/logos/paypal.svg" alt="PayPal logo" style="height:60px; width:100%; object-fit:contain; margin-bottom:12px;">
+          <h3>PayPal</h3>
+          <p><strong>Product Manager / Product Owner</strong></p>
+          <p>
+            Worked on payments-focused experiences and customer-facing product enhancements
+            in a large-scale digital platform environment.
+          </p>
+        </article>
+      </div>
 
-    <div class="timeline-item">
-      <img src="assets/paypal.svg" alt="PayPal">
-      <h3>PayPal</h3>
-      <p>Product Manager — Mobile payments platform growth, optimizing user experience and transaction flows for millions of users.</p>
-    </div>
+      <div class="story-grid" style="margin-top:18px;">
+        <article class="story-card gradient-gold">
+          <img src="assets/logos/citi.svg" alt="Citi logo" style="height:60px; width:100%; object-fit:contain; margin-bottom:12px;">
+          <h3>Citi</h3>
+          <p><strong>Product Owner</strong></p>
+          <p>
+            Focused on banking reporting systems, platform operations, and structured product execution.
+          </p>
+        </article>
 
-    <div class="timeline-item">
-      <img src="assets/citi.svg" alt="Citi">
-      <h3>Citi</h3>
-      <p>Associate Product Manager — Banking reporting platforms, data pipeline modernization, and operational analytics.</p>
-    </div>
+        <article class="story-card">
+          <h3>Core themes across roles</h3>
+          <ul>
+            <li>Legacy-to-modern transformation</li>
+            <li>Enterprise workflow design</li>
+            <li>AI and search product strategy</li>
+            <li>Cross-functional operating model design</li>
+            <li>Scalable product prioritization</li>
+          </ul>
+        </article>
 
-  </div>
-</section>
-
-<footer>
-  <p>&copy; 2025 Jashna Kapadia. All rights reserved.</p>
-</footer>
-
+        <article class="story-card">
+          <h3>What ties it together</h3>
+          <p>
+            A consistent pattern of taking fragmented products or operational systems and turning them
+            into clearer, more usable, more scalable experiences.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
